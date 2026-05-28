@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu | Mucho Kaliente</title>
+
+
+  <meta name="description" content="Mucho Kaliente offers authentic Mexican food in East Ellijay, GA. Enjoy tacos, fajitas, burritos, margaritas, and more. Dine in, takeout, catering, or order online with DoorDash!">
+  <meta name="keywords" content="Mexican restaurant East Ellijay GA, tacos, fajitas, burritos, margaritas, catering, Mucho Kaliente, Mexican food near me">
+  <meta name="author" content="Mucho Kaliente">
+
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="menu.js"></script>
+</head>
+<body>
+
+  <header>
+  <img src="images/mkLogo.jpg" alt="Mucho Kaliente Logo" class="logo">
+  <p>Authentic Mexican Cuisine</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+  </nav>
+</header>
+
+  <main>
+    <h2>Our Menu</h2>
+
+    <!-- Tabs -->
+    <div class="tab-buttons">
+      <button class="tab-btn active" onclick="showTab('main')">Main Menu</button>
+      <button class="tab-btn" onclick="showTab('lunch')">Lunch Menu</button>
+      <button class="tab-btn" onclick="showTab('A La Carte')"> A La Carte Menu</button>
+      <button class="tab-btn" onclick="showTab('Sides')"> Sides Menu</button>
+      <button class="tab-btn" onclick="showTab('Kids')"> Kids Menu</button>
+      <button class="tab-btn" onclick="showTab('Desserts')"> Dessert Menu</button>
+      <button class="tab-btn" onclick="showTab('Drinks')">Drink Menu</button>
+    </div>
+
+    <!-- Main Menu -->
+    <section id="main" class="tab-content active">
+      <div class="menu-grid">
+        <!-- Repeat this block for each category -->
+        <div class="menu-category">
+          <h3>Appetizers</h3>
+          <ul>
+            <li>
+              <strong> Choriqueso </strong>
+              <p class="description"> Monterrey Jack cheese with chorizo, onions, tomatoes, and bell peppers. Served with a side of Tortillas </p>
+            </li>
+            <li>
+                <strong> Chicken Wings </strong>
+                <p class="description"> Your choice of 10 or 20 wings covered in your choice of sauce: Buffalo, Teriyaki, Lemon Pepper, Mango Habanero or plain. Served with celery, ranch or blue cheese</p>
+
+            </li>
+            <li>
+              <strong> Quesadillas </strong>
+              <p class="description"> 1 quesadilla of your choice: Cheese, Spinach, Mushrooms, Grilled Chcken, Steak, Shrimp, Ground Beef or Shredded Chicken </p>
+            </li>
+            
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3>Dips</h3>
+          <ul>
+            <li>
+              <strong> Cheese Dip </strong>
+              <p class="description"> With OR Without Jalapeños </p>
+            </li>
+            <li>
+                <strong> Bean Dip </strong>
+            </li>
+            <li>
+              <strong> Spinach Dip </strong>
+            </li>
+            <li>
+              <strong> Guacamole Dip </strong>
+               </li>
+            <li>
+              <strong> Mexican Guacamole </strong>
+              <p class="description"> Fresh avocado with onions, tomatoes, cilantro and lime </p>
+            </li>
+
+            <li>
+              <strong> Chorizo Dip  </strong>
+               </li>
+            <li>
+          
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3>Soups & Salads </h3>
+       <ul>
+            <li>
+              <strong> Sopa De Pollo </strong>
+              <p class="description"> With OR Without Jalapeños </p>
+            </li>
+            <li>
+                <strong> Tossed Salad </strong>
+            </li>
+            <li>
+              <strong> Grilled Chicken Salad</strong>
+              <p class="description"> Grilled Chicken, bell peppers, onions, tomatoes, shredded cheese and your choice of dressing</p>
+            </li>
+            <li>
+              <strong> Papa Rellena </strong>
+               </li>
+            <li>
+              <strong> Taco Salad </strong>
+              <p class="description"> A crispy flour tortilla shell filled with your choice of meat (Beef, Chicken, Steak or Chicken Fajita), cheese dip, lettuce, tomatoes, guacamole and sour cream </p>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3> Nachos </h3>
+                   <ul>
+            <li>
+              <strong> Cheese </strong>
+            </li>
+            <li>
+                <strong> Beef AND Beans </strong>
+            </li>
+            <li>
+              <strong> Beef </strong>
+            </li>
+            <li>
+              <strong> Shredded OR Grilled Chicken </strong>
+               </li>
+            <li>
+              <strong> Mixed Vegetables </strong>
+            </li>
+
+            <li>
+              <strong> Fajita Steak, Chicken, OR Shrimp </strong>
+              <p class="description"> Your choice of meat with onions, tomatoes, and bell peppers</p>
+            </li>
+
+            <li>
+              <strong> Nachos Rancheros </strong>
+              <p class="description"> Beef, chicen AND beans, topped with lettuce, tomatoes, shredded cheese and sour cream </p>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="menu-category">
+          <h3>Fajitas </h3>
+          <h5><i> Dishes served with a side of rice, refried beans, and lettuce topped with pico de gallo, sour cream, guacamole, and tortillas </i></h5>
+          <ul>
+            <li>
+              <strong> Chicken Fajitas </strong>
+              <p class="description"> Tender strips of chicken cooked with onions, bell peppers and tomatoes</p>
+            </li>
+            <li>
+                <strong> Steak Fajitas </strong>
+                <p class="description"> Tender strips of beef steak cooked with onions, bell peppers and tomatoes</p>
+
+            </li>
+
+            <li>
+                <strong> Shrimp Fajitas </strong>
+                <p class="description"> Shrimp cooked with onions, bell peppers and tomatoes</p>
+
+            </li>
+
+             <li>
+                <strong> Mucho Kaliente Fajitas </strong>
+                <p class="description"> Chicken, Steak and Shrimp cooked with onions, bell peppers and tomatoes</p>
+
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3>Seafood & Pork </h3>
+          <ul>
+            <li>
+              <strong> Shrimp Cocktail </strong>
+              <p class="description"> Shrimp in a mexican-style cocktail sauce with pico de gallo and avacado </p>
+            </li>
+            <li>
+                <strong> Mucho Kaliente Special </strong>
+                <p class="description"> Your choice of Shrimp or Tilapia served on a bed of rice with mixed sautéed vegetables topped with cheese dip </p>
+
+            </li>
+
+            <li>
+                <strong> Fish Tacos </strong>
+                <p class="description"> Two tacos (hard or soft shelled) with lettuce and cheese. Served with rice and refried beans </p>
+
+            </li>
+
+             <li>
+                <strong> Camarones A La Diabla </strong>
+                <p class="description"> Eight jumbo shrimp covered with a spicy red sauce served with a side of rice and beans </p>
+
+              </li>
+             <li>
+              <strong> Carnitas</strong>
+              <p class="description"> Juicy pork chunks marinated and deep fried. Served with rice, refried beans, tomatilllo sauce, and tortillas </p>
+            </li>
+
+            <li> 
+              <strong>Tacos Al Pastor </strong>
+              <p class="description"> Three corn tortillas filled with marinated pork topped with cilantro and onions. Served with rice, refried beans, and tomatillo sauce </p>
+            </li>   
+
+            
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3> Chicken </h3>
+          <ul>
+            <li>
+              <strong> Grilled Chicken and Rice </strong>
+              <p class="description"> A bed of rice with an order of grilled chicken covered with cheese dip </p>
+            </li>
+
+            <h5><i> The following dishes are served with a side of rice and refried beans </i></h5>
+          
+            <li>
+                <strong> Chicken Ranchero </strong>
+                <p class="description"> Grilled chicken breast with mushroom sauce, garlic, and red wine </p>
+            </li>
+            <li>
+              <strong> Pollo Tropical</strong>
+              <p class="description"> Grilled chicken breast marinated in orange and pineapple juices with garlic and red wine</p>
+            </li>
+            <li>
+              <strong> Chicken Palapa </strong>
+              <p class="description"> Grilled chicken breast sautéed with onions, mushrooms, peppers, tomatoes, and red wine sauce topped with shredded cheese </p>
+               </li>
+            <li>
+              <strong> Pollo Loco </strong>
+              <p class="description"> Grilled chicken breast topped topped with a special sauce and cheese </p>
+            </li>
+
+            <li>
+              <strong> Chicken Spinach </strong>
+              <p class="description"> Grilled chicken breast with a special sauce made with spinach, cheese, tomatoes, onions, and sour cream  </p>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3>Steaks</h3>
+          <h5><i> We use only U.S.D.A. choice steaks 8 oz or more </i></h5>
+          <ul>
+            <li>
+              <strong> Steak Rice and Cheese </strong>
+              <p class="description"> Tender strips of beef steakes in a bed of rice covered with cheese dip </p>
+            </li>
+
+            <h5><i> The following dishes are served with a side of rice and refried beans </i></h5>
+
+            <li>
+              <strong> Steak Ranchero </strong>
+              <p class="description"> T-bone steak topped with sautéed onions, tomatoes and bell peppers </p>
+            </li>
+            <li>
+                <strong> Steak Acapulco </strong>
+                <p class="description"> Rib-eye steak with sautéed onions, tomatoes, red wine sauce and bell peppers</p>
+            </li>
+            <li>
+              <strong> Tacos de Carne Asada</strong>
+              <p class="description"> Three corn tortillas with chunks of marinated steak and tomatillo sauce </p>
+            </li>
+            <li>
+              <strong> Bistec Picado </strong>
+              <p class="description"> Rib-eye cut into bite-sized chunks with tomatoes, onions and jalapeño peppers </p>
+               </li>
+            <li>
+              <strong> Carne Asada </strong>
+              <p class="description"> Thin Rib-eye steak served with a salad (lettuce, tomatoes, and avocado) </p>
+            </li>
+
+            <li>
+              <strong> Chile Colorado </strong>
+              <p class="description"> Beef chunks with red saice pr tomatillo sauce </p>
+            </li>
+
+          </ul>
+        </div>
+
+        
+
+        <div class="menu-category">
+          <h3>Mucho Kaliente Specials </h3>
+          <ul>
+            <li>
+              <strong> Fiesta Quesadilla </strong>
+              <p class="description"> Three quesadillas: one cheese, one grilled chicken, and one steak. Served with a side of lettuce, sour cream, pico de gallo, and guacamole </p>
+            </li>
+            <li>
+              <strong>Burrito Mucho Kaliente </strong>
+              <p class="description"> Your choice of steak or grilled chicken with rice and refried beans stuffed in a flour tortilla. Served with lettuce, shredded cheese, sour cream, guacamole, and pico de gallo </p>
+            </li>
+
+            <li>
+              <strong> Enchiladas Suizas </strong>
+              <p class="description"> Three flour tortillas filled with your choice of steak or grilled chicken. Topped with green sauce, lettuce, and sour cream </p>
+            </li>
+
+            <li>
+              <strong> Burrito Deluxe </strong>
+              <p class="description">One beef or chicken burrito topped with red sauce, lettuce, tomatoes and sour cream. Served with rice and refried beans</p>
+            </li>
+
+            <li>
+              <strong>Burrito Loco</strong>
+              <p class="description"> Huge burrito stuffed with rice, refried beans, shredded chicken, and beef. Topped with shredded cheese and red sauce </p>
+            </li>
+
+            <li>
+              <strong> Quesadilla Rellena </strong>
+              <p class="description"> Stuffed cheese quesadilla with chopped beef or chicken. Served wtih lettuce, tomatoes, guacamole, sour cream, and rice</p>
+            </li>
+
+            <li>
+              <strong>Chimichanga</strong>
+              <p class="description">One flour tortilla filled with your choice of chicken or beef, deep fried and topped with lettuce, tomatoes, guacamole, nacho cheese and sour cream. Served with rice and refried beans </p>
+            </li>
+
+            <li>
+              <strong>Taquitos Mexicanos</strong>
+              <p class="description"> Three corn tortillas stuffed with chicken served with a side of lettuce, guacamole, sour cream, tomatoes, rice, and refried beans </p>
+            </li>
+
+            <li>
+              <strong>Enchiladas Supremas</strong>
+              <p class="description">Consists of four different enchiladas: beef, chicken, beans, and cheese. Topped with shredded cheese, special sauce, pork chuncks, grilled onions and peppers </p>
+            </li>
+
+            <li>
+              <strong>Quesadilla Azteca</strong>
+              <p class="description">A steak or chicken quesadilla with sautéed peppers, tomatoes, onions and corn. Served with a side salad </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3> Vegitarian Combos </h3>
+          <ul>
+            
+            <li>
+              <strong>Vegetarian A </strong>
+              <p class="description"> One cheese enchilada, one chalupa, and one bean burrito</p>
+            </li>
+
+            <li>
+              <strong>Vegetarian B</strong>
+              <p class="description">One bean burrito, one cheese quesadilla, and one chalupa </p>
+            </li>
+
+            <li>
+              <strong> Vegetarian C </strong>
+              <p class="description"> Two been burritos with a side of rice </p>
+            </li>
+
+            <li>
+              <strong>Vegetarian D: <i>Chile Poblanos</i></strong>
+              <p class="description">Two poblano peppers in egg batter, stuffed with cheese and covered with special sauce. Served with rice and refried beans </p>
+            </li>
+
+            <li>
+              <strong>Vegetarian E: <i> Mucho Kaliente Vegetarian </i></strong>
+              <p class="description">Two flour tortillas stuffed with cheese, onions, tomatoes, mushrooms, and peppers sautéed with our homeade red wine sauce. Served with rice and refried beans </p>
+            </li>
+
+            <li>
+              <strong>Vegetarian F: <i>Vegetarian Burrito Supreme </i></strong>
+              <p class="description">Broccoli, zucchini, onion, bell peppers, tomatoes, and topped with lettuce, sour cream, and shredded cheese. Served with a side of rice and refried beans </p>
+            </li>
+
+            <li>
+              <strong>Vegetarian G: <i> Fajita Vegetarian </i></strong>
+              <p class="description">Grilled mushrroms, zucchini, carrots, broccoli, onions, peppers, and tomatoes. Served with a side of rice, refried beans, lettuce, guacamole, sour cream, and pico de gallo</p>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="menu-category">
+          <h3>Combos </h3>
+          <ul>
+            
+          <li>
+            <strong>#1</strong>
+            <p class="description">One taco and two enchiladas served with a side of rice and refried beans </p>
+          </li>
+
+          <li>
+          <strong>#2</strong>
+          <p class="description">One enchilada, one taco and one chalupa </p>
+          </li>
+
+          <li>
+            <strong>#3</strong>
+            <p class="description">One taco, one enchilada and one tostada with beef and cheese </p>
+          </li>
+
+          <li>
+            <strong>#4</strong>
+            <p class="description">One chile relleno, one taco and one enchilada </p>
+          </li>
+
+          <li>
+            <strong>#5</strong>
+            <p class="description">One beef enchilada and one cheese enchilada with rice and refried beans </p>
+          </li>
+
+          <li>
+            <strong>#6</strong>
+            <p class="description">One tamale, one enchilada, rice and refried beans </p>
+          </li>
+
+          <li>
+            <strong>#7</strong>
+            <p class="description">One burrito, one enchilada and one taco </p>
+          </li>
+
+          <li>
+            <strong>#8</strong>
+            <p class="description">Two tacos with rice and beans</p>
+          </li>
+
+          <li>
+            <strong>#9</strong>
+            <p class="description">One burrito, one taco, rice and refried beans</p>
+          </li>
+
+          <li>
+            <strong>#10</strong>
+            <p class="description">One burrito, one chile relleno and refried beans </p>
+          </li>
+
+          <li>
+            <strong>#11</strong>
+            <p class="description">One enchilada, one burrito and one chile relleno </p>
+          </li>
+
+          <li>
+            <strong>#12</strong>
+            <p class="description">One enchilada, one chile relleno, rice and refried beans </p>
+          </li>
+
+          <li>
+            <strong>#13</strong>
+            <p class="description">One burrito, one enchilada and one tamale </p>
+          </li>
+
+          <li>
+            <strong>#14</strong>
+            <p class="description">One burrito, one chile relleno and one chalupa </p>
+          </li>
+
+          <li>
+            <strong>#15</strong>
+            <p class="description">One burrito, one enchilada and one chalupa </p>
+          </li>
+
+          <li>
+            <strong>#16</strong>
+            <p class="description">One tostada, one burrito, and refried beans </p>
+          </li>
+
+          <li>
+            <strong>#17</strong>
+            <p class="description">One chile relleno, one burrito, and rice </p>
+          </li>
+
+          <li>
+            <strong>#18</strong>
+            <p class="description">One burrito, one enchilada, rice and refried beans </p>
+          </li>
+
+          <li>
+            <strong>#19</strong>
+            <p class="description">One tamale, one enchilada and one tostada</p>
+          </li>
+
+          <li>
+            <strong>#20</strong>
+            <p class="description">One tamale, one burrito and one tostada </p>
+          </li>
+
+          <li>
+            <strong>#21</strong>
+            <p class="description">One chile relleno, one burrito and one taco </p>
+          </li>
+
+          <li>
+            <strong>Special Combo Dinner </strong>
+            <p class="description">One burrito, one enchilada, one tamale, one chile relleno, one chalupa, one taco, rice and refried beans </p>
+          </li>
+
+          </ul>
+        </div>
+
+       
+
+        
+      </div>
+    </section>
+
+    <!-- Lunch Menu -->
+     
+    <section id="lunch" class="tab-content">
+      <p class="note">* Available daily from open until 3 PM.</p>
+      <div class="menu-grid">
+        <div class="menu-category">
+          <h3>Fajitas</h3>
+          <ul>
+            <li>
+              <strong> Chicken Fajitas </strong>
+              <p class="description"> Tender strips of chicken cooked with onions, bell peppers and tomatoes. Served with rice, refried beans, and lettuce topped with pico de gallo, sour cream and guacamole, and tortillas  </p>
+            </li>
+            <li>
+                <strong> Steak Fajitas </strong>
+                <p class="description"> Tender strips of beef steak cooked with onions, bell peppers and tomatoes. Served with rice, refried beans, and lettuce topped with pico de gallo, sour cream and guacamole, and tortillas</p>
+
+            </li>
+          </ul>
+        </div>
+
+<div class="menu-category">
+          <h3>Chicken</h3>
+          <p class="description"> Dishes served with Rice & Refired Beans </p>
+          <ul>
+            <li>
+              <strong> Chicken Ranchero </strong>
+              <p class="description">A chicken breast with mushroom sauce, garlic and red wine </p>
+            </li>
+            <li>
+                <strong> Pollo Tropical </strong>
+                <p class="description"> A chicken breast marinated in orand & pineapple juices with garlic & tropical spices </p>
+
+            </li>
+            <li>
+              <strong> Chicken Palapa </strong>
+              <p class="description"> A chicken breast sautéed with onions, mushrooms, peppers, tomatoes, and red wine sauce </p>
+            </li>
+            <li>
+              <strong> Chicken Spinach </strong>
+              <p class="description">A chicken breast with a special sauce made with spinach, cheese, tomatoes, onions and sour cream </p>
+            </li>
+            <li>
+              <strong> Pollo Loco </strong>
+              <p class="description">A grilled chicken breast topped with a special sause and cheese </p>
+            </li>
+          </ul>
+        </div>
+
+<div class="menu-category">
+          <h3> Lunch Specials</h3>
+          <ul>
+            <li>
+              <strong> Special #1 </strong>
+              <p class="description"> One taco, chile relleno, refried beans and guacamole salad </p>
+            </li>
+            <li>
+                <strong> Special #2 </strong>
+                <p class="description"> One beef burrito, rice and refried beans </p>
+
+            </li>
+            <li>
+              <strong> Special #3 </strong>
+              <p class="description"> One beef burrito, one cheese enchilada, and rice </p>
+            </li>
+            <li>
+              <strong> Lunch Enchilada </strong>
+              <p class="description"> A soft corn tortilla filled with checken or beef, refried beans and rice </p>
+            </li>
+            <li>
+              <strong> Speedy Gonzalez </strong>
+              <p class="description"> One enchilada, one taco, and rice <em>OR</em> refried beans </p>
+            </li>
+
+            <li>
+              <strong> Huevos Rancheros </strong>
+              <p class="description"> Two over-medium eggs covered with mild ranchero sause. Served with rice, refried beans, and tortillas </p>
+            </li>
+            <li>
+              <strong> Huevos a La Mexicana </strong>
+              <p class="description"> Scrambled eggs with tomatoes, bell peppers, and onions served with rice, refried beans, and tortillas </p>
+            </li>
+            <li>
+              <strong> Chorizo con Huevos </strong>
+              <p class="description"> Two scrambled eggs with corizo. Served with rice, refired beans, and tortillas.  </p>
+            </li>
+
+
+          </ul>
+
+
+        </div>
+
+        <div class="menu-category">
+          <h3> Others </h3>
+          <ul>
+          <li>
+              <strong> Burrito Deluxe </strong>
+              <p class="description"> One beef <i>or</i> chicken burrito with sauce, topped with lettuce, tomatoes, and sour cream. Served with rice and refried beans </p>
+            </li>
+            <li>
+              <strong> Chimichanga </strong>
+              <p class="description"> One deep-fried flour tortilla filled with your choice of chunks of beef or chicken. Topped with lettuce, tomatoes, guacamole, nacho cheese, and sour cream. Served with rice and refried beans </p>
+            </li>
+            <li>
+              <strong> Taco Salad  </strong>
+              <p class="description"> One enchilada, one taco, and rice <em>OR</em> refried beans </p>
+            </li>
+
+            <li>
+              <strong> Papa Rellena </strong>
+              <p class="description"> One enchilada, one taco, and rice <em>OR</em> refried beans </p>
+            </li>
+            </ul>
+        </div>
+
+
+       
+      </div>
+      
+    </section>
+
+
+    <section id="A La Carte" class="tab-content">
+      <div class="menu-grid">
+        <!-- Repeat this block for each category -->
+        <div class="menu-category">
+          <strong>Tamale</strong>
+          <p class="description">A singular tamale or an order (includes 3)</p>
+
+          <strong>Chalupa</strong>
+          <br><br>
+          <strong>Hard/Soft shell tacos </strong>
+          <p class="description">Your choice protein with lettuce and cheese on a hard or soft shell tortilla</p>
+
+          <br><br>
+          <strong>Enchilada</strong>
+          <p class="description">Your choice of protein wrapped in a corn tortilla topped with shredded cheese and covered in red sauce </p>
+
+          <br><br>
+          <strong>Burrito</strong>
+          <p class="description">Your choice of protein stuffed in a flour tortilla topped with shredded cheese and red sauce </p>
+
+          <br><br>
+          <strong>Chile Relleno</strong>
+          <p class="description">Pablano pepper stuffed with cheese and covered in red sauce</p>
+
+          <br><br>
+          <strong>Beef Tostada </strong>
+          <p class="description">A flat tortilla shell topped with ground beef, covered in cheese dip and topped with lettuce.....................</p>
+
+        </div>
+      </div>
+      </section>
+
+
+      <section id="Sides" class="tab-content">
+      <div class="menu-grid">
+        <!-- Repeat this block for each category -->
+        <div class="menu-category">
+          <ul>
+          <strong>Jalapeños</strong>
+          <br><br>
+          
+          <strong>Pico De Gallo</strong>
+          <br><br>
+
+          <strong> Tortillas </strong>
+          <br><br>
+
+          <strong>Sour Cream</strong>
+          <br><br>
+          
+          <strong>Shredded Cheese</strong>
+          <br><br>
+
+          <strong>Refried Beans</strong>
+          <br><br>
+
+          <strong>Rice</strong>
+          <br><br>
+
+          <strong>Zucchini</strong>
+          <br><br>
+          
+          <strong>Broccoli</strong>
+          <br><br>
+
+          <strong>Avocado</strong>
+          <br><br>
+
+          <strong>Chorizo </strong>
+          <br><br>
+
+          <strong>Mixed Vegetables</strong>
+          <br><br>
+          
+          <strong>Grilled Chicken</strong>
+          <br><br>
+
+          <strong>Steak</strong>
+          <br><br>
+
+          <strong>Shrimp</strong>
+          <br><br>
+
+          <strong>Cheese Dip over food </strong>
+          <br><br>
+
+          <strong>Extra Chips</strong>
+
+          </ul>
+        </div>
+      </div>
+      </section>
+
+
+      <section id="Kids" class="tab-content">
+      <div class="menu-grid">
+        <!-- Repeat this block for each category -->
+        <div class="menu-category">
+          <strong>#1</strong>
+          <p class="description">Beef Burrito & Beef Taco </p>
+
+          <br><br>
+          <strong>#2</strong>
+          <p class="description">Beef burrito and refried beans</p>
+          <br><br>
+
+          <strong>#3</strong>
+          <p class="description">Beef enchilada and rice </p>
+
+          <br><br>
+          <strong>#4</strong>
+          <p class="description">Beef taco, rice and refried beans </p>
+
+          <br><br>
+          <strong>#5</strong>
+          <p class="description">Cheese quesadilla and Rice</p>
+
+          <br><br>
+          <strong>#6</strong>
+          <p class="description">Chicken Fingers and fries </p>
+
+          <br><br>
+          <strong>#7</strong>
+          <p class="description">Hamburger with lettuce, tomato, cheese, and fries </p>
+
+          <br><br>
+          <strong>#8</strong>
+          <p class="description">Hot dog and fries </p>
+
+        </div>
+      </div>
+      </section>
+
+      <section id="Desserts" class="tab-content">
+      <div class="menu-grid">
+        <!-- Repeat this block for each category -->
+        <div class="menu-category">
+          <strong>Sopapilla</strong>
+          <p class="description">A deep-fried flour tortilla topped with honey butter and cinnamon</p>
+          <p class="description">*add vanilla ice cream for an up charge </p>
+
+          <strong></strong>
+          <br><br>
+          <strong>Flan</strong>
+          <p class="description"> A traditional Mexican-style creamy caramel dessert with a rich silky texture and sweet golden syrup topping </p>
+
+          <br><br>
+          <strong>Fried Ice Cream </strong>
+        
+
+        </div>
+      </div>
+      </section>
+
+    <!-- Drink Menu -->
+    <section id="Drinks" class="tab-content">
+      <div class="menu-grid">
+        <div class="menu-category">
+          <h3>Non-Alcoholic</h3>
+
+          <ul>
+            <li>
+              <strong>Fountain Drinks </strong>
+              <p class="description">
+                Pepsi,
+                Diet Pepsi,
+                Mountain Dew,
+                Orange Fanta,
+                Pink Lemonade,
+                Sprite,
+                Root Beer,
+                Dr Pepper,
+                Soda Water 
+              </p>
+            </li>
+            <li>
+              <strong>Other</strong>
+              <p class="description">
+                Water, Sweet Tea
+                <br><br>
+                Jarritos
+                <br><br>
+                Bottled Soda Drinks
+                </p> 
+            </li>
+
+                <li>
+                  <strong> Aguas Frescas </strong>
+                  <p class="description">
+                    Horchata, Mango, pineapple
+                  </p>
+                </li>
+
+          </ul>
+          
+        </div>
+
+        <div class="menu-category">
+          <h3>Alcoholic</h3>
+          <p class="note">*Only drinks made in house are available To-Go</p>
+          <p class="note">*To-go Drinks must be purchased with an entrée</p>
+          <ul>
+            <li>
+              <strong>Margaritas </strong>
+              <br><br>
+              <i>On the Rocks or Frozen</i>
+              <p class="description"> Mucho Kaliente Margaritas
+                <br><br>
+                Regular Margaritas 
+                <br><br>
+                Flavored Margaritas <br><br>
+                <i>*Mango, Strawberry, Rasberry, Peach</i>
+                <br><br>
+                Jumbo Margaritas
+                <br><br>
+                Margarita Pitcher
+
+              </p>
+
+            </li>
+
+            <li>
+              <strong>Daiquiri</strong>
+              <p class="description"><i>Piña Colada, Strawberry, Peach, Mango, Rasberry</i></p>
+            </li>
+
+            <li>
+              <strong>Mixed Drinks</strong>
+              <p class="description"><i>regular or double shot</i></p>
+            </li>
+
+             <li>
+              <strong>Wine</strong>
+              <p class="description"><i>Sangria, Merlot, Pinot Grigio, Chardonnay, White Zinfindel, Cabernet</i></p>
+            </li>
+
+             <li>
+              <strong>Beer</strong>
+              <p class="description"> Michelada
+                <br><br>
+                <strong>Imported Beer</strong><br><br>
+                <i>Dos Equis (xx), Pacifico, Corona & Corona Light, Victoria, Tecate, Modelo & Negro Modelo, Heinikein</i>
+                <br><br>
+                <strong>Domestic Beer</strong>
+                 <br><br>
+                <i>Budweiser, Bud Light, Michelob Ultra & Michelob Light, Miller Light, Smirnoff Ice, Coors Light, Yuengling, O'Doul's (non-alcoholic) </i>
+                <br><br>
+                <strong>Draft Beer</strong>
+                <br><br>
+                <i>Budweiser, Bud Light, Miller Light, Dos Eqius (XX) Amber</i><br><br>
+                <i>*Offered in Glass (16oz), Grande Glass (32oz) or Pitcher</i>
+
+              </p>
+
+            </li>
+
+
+
+          </ul>
+          
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2002 Mucho Kaliente</p>
+  </footer>
+</body>
+</html>
